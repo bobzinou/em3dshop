@@ -21,8 +21,16 @@
       "name": "Lumière Décorative Leonida Vice City GTA VI",
       "category": "Décorations",
       "price": 24.99,
-      "description": "Lumière Décorative Leonida Vice City GTA VI. <strong>LED NON FOURNI</strong>",
+      "description": "Lumière Décorative Leonida Vice City GTA VI. <strong>Couleurs personnalisable à demander // LED NON FOURNI</strong>",
       "images": ["lightbox-leonida.png","lightbox-leonida2.png"]
+    },
+	{
+      "id": "lightbox-gta",
+      "name": "Lumière Décorative GTA VI",
+      "category": "Décorations",
+      "price": 24.99,
+      "description": "Lumière Décorative GTA VI. <strong>Couleurs personnalisable à demander // LED NON FOURNI</strong>",
+      "images": ["lightbox-gta.png","lightbox-gta2.png","lightbox-gta3.png"]
     }
   ],
   "noel": [
