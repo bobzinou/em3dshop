@@ -1,11 +1,11 @@
 // theme.js - Gestion des thèmes visuels du site
 
 const THEMES = {
-  halloween: {
-    name: "Halloween",
-    class: "theme-halloween",
-    primary: "#ff7518",
-    bg: "#0d0d0d"
+  gta6: {
+    name: "Accessoires Consoles",
+    class: "theme-gta6",
+    primary: "#ff2e93",
+    bg: "#0b0b1a"
   },
   noel: {
     name: "Noël",
@@ -27,7 +27,7 @@ const THEMES = {
   }
 };
 
-let currentTheme = "halloween";
+let currentTheme = "gta6";
 
 function applyTheme(themeKey) {
   currentTheme = themeKey;

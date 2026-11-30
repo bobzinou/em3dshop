@@ -27,13 +27,19 @@ body {
   --card-bg: #1f1f1f;
 }
 
-body[data-theme="halloween"] {
-  --primary: #ff6600;
-  --bg-secondary: #000000;
-  --bg: #1a0d26;
-  --text: #ffcc66;
-  --border: #ff6600;
-  --card-bg: #2a1a3a;
+body[data-theme="gta6"] {
+  --primary: #ff2e93;
+  --bg-secondary: #11102b;
+  --bg: #100b24;
+  --text: #f5edff;
+  --border: #00e5ff;
+  --card-bg: #211735;
+  background-image: linear-gradient(160deg, #100b24 0%, #24113f 48%, #102a4c 100%);
+  background-attachment: fixed;
+}
+
+body[data-theme="gta6"] .site-header {
+  background: linear-gradient(110deg, #24113f 0%, #351345 50%, #102a4c 100%);
 }
 
 body[data-theme="noel"] {
