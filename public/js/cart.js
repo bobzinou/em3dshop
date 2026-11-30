@@ -111,9 +111,9 @@ function updateTotals() {
   if (pickup) {
     shippingCost = 0;
   } else if (relayPoint) {
-    shippingCost = 0.01; // 👉 adapte ce tarif à ton vrai prix Mondial Relay
+    shippingCost = 3.99; // 👉 adapte ce tarif à ton vrai prix Mondial Relay
   } else {
-    shippingCost = 0.01;
+    shippingCost = 3.99;
   }
 
   // ✅ APPLIQUER LA RÉDUCTION PROMO
