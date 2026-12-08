@@ -329,7 +329,7 @@
       "id": "stitch",
       "name": "Tableau HueForge Stitch",
       "category": "Décorations",
-      "price": 6.99,
+      "price": 0.01,
       "description": "Tableau décoratif HueForge Stitch, ambiance florale bleu nuit avec cadre. <strong>Dimensions : 20 x 20 cm</strong>",
       "images": ["stitch.png"]
     }
