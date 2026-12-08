@@ -1,5 +1,5 @@
 {
-  "gta6": [
+  "accessoires-consoles": [
     {
       "id": "supp-manette-casque",
       "name": "Support de Manettes et Casque GTA VI",
@@ -31,6 +31,14 @@
       "price": 24.99,
       "description": "Lumière Décorative GTA VI. <strong>Couleurs personnalisable à demander // LED NON FOURNI</strong>",
       "images": ["lightbox-gta.png","lightbox-gta2.png","lightbox-gta3.png"]
+    },
+	{
+      "id": "support-krakmou",
+      "name": "Support de manettes PS5 / Xbox / Switch Krakmou",
+      "category": "Décorations",
+      "price": 22,
+      "description": "Support de manettes PS5 / Xbox / Switch Krakmou.",
+      "images": ["Krakmou1.png","Krakmou2.png"]
     }
   ],
   "noel": [

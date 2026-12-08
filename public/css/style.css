@@ -27,7 +27,7 @@ body {
   --card-bg: #1f1f1f;
 }
 
-body[data-theme="gta6"] {
+body[data-theme="accessoires-consoles"] {
   --primary: #ff2e93;
   --bg-secondary: #11102b;
   --bg: #100b24;
@@ -38,7 +38,7 @@ body[data-theme="gta6"] {
   background-attachment: fixed;
 }
 
-body[data-theme="gta6"] .site-header {
+body[data-theme="accessoires-consoles"] .site-header {
   background: linear-gradient(110deg, #24113f 0%, #351345 50%, #102a4c 100%);
 }
 

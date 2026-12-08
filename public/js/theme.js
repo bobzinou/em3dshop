@@ -1,9 +1,9 @@
 // theme.js - Gestion des thèmes visuels du site
 
 const THEMES = {
-  gta6: {
+  "accessoires-consoles": {
     name: "Accessoires Consoles",
-    class: "theme-gta6",
+    class: "theme-accessoires-consoles",
     primary: "#ff2e93",
     bg: "#0b0b1a"
   },
@@ -27,12 +27,12 @@ const THEMES = {
   }
 };
 
-let currentTheme = "gta6";
+let currentTheme = "accessoires-consoles";
 
 function applyTheme(themeKey) {
   currentTheme = themeKey;
   document.body.setAttribute("data-theme", themeKey);
-  
+
   // Mise à jour visuelle de la nav (bouton actif)
   document.querySelectorAll(".theme-btn").forEach(b => {
     b.classList.toggle("active", b.dataset.theme === themeKey);
