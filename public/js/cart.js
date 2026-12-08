@@ -287,9 +287,9 @@ function renderPayPalButton() {
   if (pickup) {
     shippingCost = 0;
   } else if (relay && relayPoint) {
-    shippingCost = 0.01;
+    shippingCost = 3.99;
   } else {
-    shippingCost = 0.01;
+    shippingCost = 3.99;
   }
 
   // ✅ APPLIQUER LA RÉDUCTION DANS LE TOTAL ENVOYÉ À PAYPAL
